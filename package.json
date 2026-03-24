@@ -1,0 +1,23 @@
+{
+  "name": "agent-cpu",
+  "version": "1.0.0",
+  "description": "AI Agent Framework - Code-as-Plan Architecture with Step Debugging",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "node server/index.js",
+    "client": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "start": "node server/index.js",
+    "install:all": "npm install && cd client && npm install"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "socket.io": "^4.7.5",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "acorn": "^8.12.1",
+    "acorn-walk": "^8.3.3",
+    "astring": "^1.9.0",
+    "openai": "^4.68.0"
+  }
+}
